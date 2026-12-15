@@ -1,5 +1,19 @@
 [
     {
+        "version":  "0.6.1",
+        "date":  "2026-12-15",
+        "title":  "Abas Adaptáveis à Largura da Tela",
+        "changes":  [
+                        {
+                            "kind":  "improved",
+                            "text":  "Ao abrir várias abas, elas encolhem proporcionalmente para caber na largura da janela (estilo Chrome/Brave) antes de rolar."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.6.1/GhostView_0.6.1_x64-setup.exe",
+        "assetName":  "GhostView_0.6.1_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.6.1/SHA256SUMS.txt"
+    },
+    {
         "version":  "0.6.0",
         "date":  "2026-12-15",
         "title":  "DoH Nativo, Monitor de RAM, Smart RAM Guard, Seletor de Qualidade HLS, Anti-Fingerprinting, Proxy \u0026 Favicons",
@@ -24,10 +38,7 @@
                             "kind":  "improved",
                             "text":  "Favicons, spinner de carregamento e ícone de áudio inteligente (só aparece quando a aba toca som ou está mutada)."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.6.0/GhostView_0.6.0_x64-setup.exe",
-        "assetName":  "GhostView_0.6.0_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.6.0/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "0.5.3",
