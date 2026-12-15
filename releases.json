@@ -1,5 +1,19 @@
 [
     {
+        "version":  "0.5.3",
+        "date":  "2026-12-15",
+        "title":  "Fix de Links Clicados em Buscadores/Agregadores (Sem Tela Preta)",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Clicar em links a partir de buscadores ou agregadores não aciona mais falsos bloqueios $third-party no documento principal (carrega de primeira sem precisar recarregar)."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.5.3/GhostView_0.5.3_x64-setup.exe",
+        "assetName":  "GhostView_0.5.3_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.5.3/SHA256SUMS.txt"
+    },
+    {
         "version":  "0.5.2",
         "date":  "2026-12-15",
         "title":  "Fix de Tela Preta ao Minimizar/Restaurar Configurações",
@@ -8,10 +22,7 @@
                             "kind":  "fixed",
                             "text":  "Corrigida a tela preta que aparecia ao minimizar e restaurar a janela com Configurações (ou painéis internos) abertos."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.5.2/GhostView_0.5.2_x64-setup.exe",
-        "assetName":  "GhostView_0.5.2_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.5.2/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "0.5.1",
