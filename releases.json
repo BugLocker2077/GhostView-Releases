@@ -1,5 +1,31 @@
 [
     {
+        "version":  "0.5.0",
+        "date":  "2026-12-15",
+        "title":  "Configurações em Tela Cheia, Popup Downloads Polido, Ctrl+F, Mute/Zoom/Dark por Aba \u0026 Histórico em RAM",
+        "changes":  [
+                        {
+                            "kind":  "improved",
+                            "text":  "Configurações agora abrem em tela cheia com sidebar fixa, dashboard de status, cartões visuais de tema, scrollbar escura e aba Atalhos."
+                        },
+                        {
+                            "kind":  "fixed",
+                            "text":  "Popup flutuante de Downloads redesenhado sem espaço vazio e corrigido o bug de reabrir ao clicar no mesmo botão para fechar."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Buscar na página (Ctrl+F), Mudo individual por aba, Zoom por aba (Ctrl +/-/0) e Forçar Modo Escuro (☾) na barra de URL."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Histórico efêmero da sessão em RAM (Ctrl+H) e menu de botão direito na barra/abas com Reabrir aba fechada (Ctrl+Shift+T), Duplicar, Hibernar e Fechar outras."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.5.0/GhostView_0.5.0_x64-setup.exe",
+        "assetName":  "GhostView_0.5.0_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.5.0/SHA256SUMS.txt"
+    },
+    {
         "version":  "0.4.3",
         "date":  "2026-12-15",
         "title":  "Gravação Contínua de Lives HLS com Botão Parar \u0026 Updates sem HTTP 403",
@@ -20,10 +46,7 @@
                             "kind":  "fixed",
                             "text":  "Feed de atualizações migrado para releases.json via raw.githubusercontent.com (elimina o erro HTTP 403 de limite da API do GitHub)."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.4.3/GhostView_0.4.3_x64-setup.exe",
-        "assetName":  "GhostView_0.4.3_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.4.3/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "0.4.2",
