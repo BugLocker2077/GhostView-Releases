@@ -1,5 +1,35 @@
 [
     {
+        "version":  "0.6.0",
+        "date":  "2026-12-15",
+        "title":  "DoH Nativo, Monitor de RAM, Smart RAM Guard, Seletor de Qualidade HLS, Anti-Fingerprinting, Proxy \u0026 Favicons",
+        "changes":  [
+                        {
+                            "kind":  "improved",
+                            "text":  "Limites de cache de mídia/disco no WebView2, Smart RAM Guard (teto de abas vivas) e debounce de 150ms em títulos de lives."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "DNS-over-HTTPS (Cloudflare/Quad9/Google), Anti-Fingerprinting (Canvas/CPU) e Proxy da Sessão (HTTP/SOCKS5/Tor) nas Configurações."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Monitor de RAM ao vivo no dashboard com botão \u0027Liberar RAM\u0027 em 1 clique."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Seletor de qualidade HLS (HD ▾) para baixar 1080p/720p/480p direto no popup de Downloads."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Favicons, spinner de carregamento e ícone de áudio inteligente (só aparece quando a aba toca som ou está mutada)."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.6.0/GhostView_0.6.0_x64-setup.exe",
+        "assetName":  "GhostView_0.6.0_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.6.0/SHA256SUMS.txt"
+    },
+    {
         "version":  "0.5.3",
         "date":  "2026-12-15",
         "title":  "Fix de Links Clicados em Buscadores/Agregadores (Sem Tela Preta)",
@@ -8,10 +38,7 @@
                             "kind":  "fixed",
                             "text":  "Clicar em links a partir de buscadores ou agregadores não aciona mais falsos bloqueios $third-party no documento principal (carrega de primeira sem precisar recarregar)."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.5.3/GhostView_0.5.3_x64-setup.exe",
-        "assetName":  "GhostView_0.5.3_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.5.3/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "0.5.2",
