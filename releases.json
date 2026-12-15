@@ -1,0 +1,200 @@
+[
+    {
+        "version":  "0.4.3",
+        "date":  "2026-12-15",
+        "title":  "Gravação Contínua de Lives HLS com Botão Parar \u0026 Updates sem HTTP 403",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Streams ao vivo (.m3u8) não duplicam mais na lista do sniffer (ignora parâmetros temporários de cache-busting)."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Gravação contínua de lives HLS com contador em tempo real e botão \u0027⏹ Parar\u0027 no painel de Downloads."
+                        },
+                        {
+                            "kind":  "fixed",
+                            "text":  "Remux FFmpeg agora zera o timestamp da live para 00:00:00 (corrige vídeos vazios ou com duração falsa de horas)."
+                        },
+                        {
+                            "kind":  "fixed",
+                            "text":  "Feed de atualizações migrado para releases.json via raw.githubusercontent.com (elimina o erro HTTP 403 de limite da API do GitHub)."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.4.3/GhostView_0.4.3_x64-setup.exe",
+        "assetName":  "GhostView_0.4.3_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.4.3/SHA256SUMS.txt"
+    },
+    {
+        "version":  "0.4.2",
+        "date":  "2026-12-12",
+        "title":  "Atualizações Automáticas via Repositório Público de Releases",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Verificador de atualizações agora usa o repositório público GhostView-Releases (corrige o erro HTTP 403)."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Mensagem clara quando o limite de verificações do GitHub é atingido."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.4.1",
+        "date":  "2026-12-12",
+        "title":  "Fix da Barra de URL entre Abas \u0026 Instalador FFmpeg em 1 Clique nas Configurações",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Selecionar uma URL na barra de endereços e trocar de aba agora sincroniza corretamente com a nova aba."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Status e botão Instalar FFmpeg (conversão automática .ts → .mp4) integrados em Configurações → Geral."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.4.0",
+        "date":  "2026-12-12",
+        "title":  "Auto-Updater Silencioso em 1 Clique (SHA-256) \u0026 Memória de Volume em Vídeos",
+        "changes":  [
+                        {
+                            "kind":  "added",
+                            "text":  "Atualização em 1 clique dentro do app: baixa o instalador com progresso, valida SHA-256, instala silenciosamente e reinicia o GhostView."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Volume inicial de vídeos em 40% (configurável) + memória automática do volume ajustado na stream para todas as novas abas da sessão."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.3.2",
+        "date":  "2026-12-12",
+        "title":  "Menu de Contexto GhostView, Abas em Segundo Plano \u0026 Otimização de Vídeos",
+        "changes":  [
+                        {
+                            "kind":  "added",
+                            "text":  "Menu de botão direito limpo e exclusivo do GhostView (Abrir em 2º plano, PiP e Print rápido)."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Links abertos em nova aba agora carregam em segundo plano sem tirar o foco da aba atual."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Otimizações para vídeos fluidos: anti-overlay em requestIdleCallback, throttle de IPC (250ms), fast-path para segmentos .ts/.m4s e limite Range de 2 MB no preview."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Verificador de atualizações conectado ao repositório oficial BugLocker2077/GhostView."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.3.1",
+        "date":  "2026-12-12",
+        "title":  "Zero Flash em Novas Abas, Fix da Barra de URL, Arte NSIS \u0026 GitHub Release",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Digitar um site na barra de endereços e pressionar Enter agora sempre carrega de forma confiável."
+                        },
+                        {
+                            "kind":  "fixed",
+                            "text":  "Eliminado o flash branco ao abrir novas abas e o popup flutuante de downloads (agora fecha ao clicar fora)."
+                        },
+                        {
+                            "kind":  "fixed",
+                            "text":  "Arte lateral e cabeçalho do instalador NSIS atualizados para o ícone oficial em névoa ondulada."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Abas reproduzindo áudio/stream em segundo plano não hibernam automaticamente."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Repositório pronto para GitHub com README, licença MIT e workflow automático de releases."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.3.0",
+        "date":  "2026-12-11",
+        "title":  "Downloads Flutuantes, Arrastar Abas, Picture-in-Picture, Temas \u0026 Novos Ícones",
+        "changes":  [
+                        {
+                            "kind":  "added",
+                            "text":  "Bloco flutuante de Downloads e Streams sem esconder ou interromper a aba em exibição."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Arrastar e soltar abas na barra superior para reordenar livremente."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Botão Picture-in-Picture (PiP) na barra para destacar vídeos com 1 clique."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "5 temas escuros em tempo real (Obsidian, Midnight, Crimson, Amethyst e OLED)."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Conjunto completo de ícones da barra superior renovado com traço vetorial uniforme."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.2.0",
+        "date":  "2026-12-11",
+        "title":  "Atualizações Automáticas, Changelog Cumulativo \u0026 Nova UI de Configurações",
+        "changes":  [
+                        {
+                            "kind":  "added",
+                            "text":  "Busca automática de atualizações ao abrir o GhostView + botão manual Verificar atualizações."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Changelog cumulativo integrado que mostra todas as mudanças acumuladas mesmo pulando várias versões."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Nova tela de Configurações redesenhada com menu lateral (Geral, Privacidade, Atualizações \u0026 Changelog)."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.1.0",
+        "date":  "2026-12-10",
+        "title":  "Lançamento Inicial do GhostView Browser",
+        "changes":  [
+                        {
+                            "kind":  "added",
+                            "text":  "Multiabas reais em sessão 100% efêmera (zero persistência em disco) com hibernação automática de abas."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Motor adblock-rust (Brave) em nível de rede com EasyList + EasyPrivacy em RAM, anti-pop-up e anti-overlay."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Botão de Pânico (Ctrl+Shift+X / ESC duplo) com mute imediato e modo Ocultar ou Sair."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Print nativo da viewport (com modo zero-disco) e gravação de aba (.webm) sem diálogo de telas."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Sniffer .m3u8/.mp4/.webm, mini-player com proxy anti-403/CORS e downloader nativo em Rust."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Página inicial dark própria (gvhome://), ícones em névoa ondulada e instalador Windows NSIS personalizado."
+                        }
+                    ]
+    }
+]
