@@ -1,5 +1,23 @@
 [
     {
+        "version":  "0.5.1",
+        "date":  "2026-12-15",
+        "title":  "Ajuste Visual dos Cartões de Tema \u0026 Grid de Privacidade",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Corrigida a altura dos cartões de tema nas Configurações para que preview e título fiquem perfeitamente enquadrados."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Auditoria de Privacidade agora usa grid responsivo em 2 colunas em telas largas."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.5.1/GhostView_0.5.1_x64-setup.exe",
+        "assetName":  "GhostView_0.5.1_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.5.1/SHA256SUMS.txt"
+    },
+    {
         "version":  "0.5.0",
         "date":  "2026-12-15",
         "title":  "Configurações em Tela Cheia, Popup Downloads Polido, Ctrl+F, Mute/Zoom/Dark por Aba \u0026 Histórico em RAM",
@@ -20,10 +38,7 @@
                             "kind":  "added",
                             "text":  "Histórico efêmero da sessão em RAM (Ctrl+H) e menu de botão direito na barra/abas com Reabrir aba fechada (Ctrl+Shift+T), Duplicar, Hibernar e Fechar outras."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.5.0/GhostView_0.5.0_x64-setup.exe",
-        "assetName":  "GhostView_0.5.0_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.5.0/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "0.4.3",
