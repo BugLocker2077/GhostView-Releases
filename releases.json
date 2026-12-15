@@ -1,5 +1,19 @@
 [
     {
+        "version":  "0.5.2",
+        "date":  "2026-12-15",
+        "title":  "Fix de Tela Preta ao Minimizar/Restaurar Configurações",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Corrigida a tela preta que aparecia ao minimizar e restaurar a janela com Configurações (ou painéis internos) abertos."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.5.2/GhostView_0.5.2_x64-setup.exe",
+        "assetName":  "GhostView_0.5.2_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.5.2/SHA256SUMS.txt"
+    },
+    {
         "version":  "0.5.1",
         "date":  "2026-12-15",
         "title":  "Ajuste Visual dos Cartões de Tema \u0026 Grid de Privacidade",
@@ -12,10 +26,7 @@
                             "kind":  "improved",
                             "text":  "Auditoria de Privacidade agora usa grid responsivo em 2 colunas em telas largas."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.5.1/GhostView_0.5.1_x64-setup.exe",
-        "assetName":  "GhostView_0.5.1_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.5.1/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "0.5.0",
