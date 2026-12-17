@@ -1,5 +1,19 @@
 [
     {
+        "version":  "1.0.1",
+        "date":  "2026-12-17",
+        "title":  "Fix: Aba Configurações Permanece Aberta ao Trocar de Aba",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Clicar em outra aba ou abrir nova aba não fecha mais a aba ⚙ Configurações automaticamente — ela fica aberta até você fechá-la manualmente."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.1/GhostView_1.0.1_x64-setup.exe",
+        "assetName":  "GhostView_1.0.1_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.1/SHA256SUMS.txt"
+    },
+    {
         "version":  "1.0.0",
         "date":  "2026-12-17",
         "title":  "GhostView 1.0 — Aba de Configurações Real, Split View Redimensionável/Invertível, Menu Inteligente na URL \u0026 Ícone Restaurar",
@@ -20,10 +34,7 @@
                             "kind":  "fixed",
                             "text":  "Botão Maximizar/Restaurar ao lado do Fechar agora alterna corretamente entre os ícones □ e ❐."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.0/GhostView_1.0.0_x64-setup.exe",
-        "assetName":  "GhostView_1.0.0_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.0/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "0.9.0",
