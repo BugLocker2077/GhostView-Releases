@@ -1,5 +1,23 @@
 [
     {
+        "version":  "1.0.2",
+        "date":  "2026-12-17",
+        "title":  "Otimização Massiva de RAM (1 Ambiente WebView2) \u0026 Medidor PrivateUsage Real",
+        "changes":  [
+                        {
+                            "kind":  "improved",
+                            "text":  "Chrome e abas padrão agora compartilham 1 único ambiente WebView2 (corta os processos pela metade e economiza ~150 MB de RAM real)."
+                        },
+                        {
+                            "kind":  "fixed",
+                            "text":  "Medidor de RAM migrado para PrivateUsage (elimina a dupla contagem da msedge.dll compartilhada entre processos filhos)."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.2/GhostView_1.0.2_x64-setup.exe",
+        "assetName":  "GhostView_1.0.2_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.2/SHA256SUMS.txt"
+    },
+    {
         "version":  "1.0.1",
         "date":  "2026-12-17",
         "title":  "Fix: Aba Configurações Permanece Aberta ao Trocar de Aba",
@@ -8,10 +26,7 @@
                             "kind":  "fixed",
                             "text":  "Clicar em outra aba ou abrir nova aba não fecha mais a aba ⚙ Configurações automaticamente — ela fica aberta até você fechá-la manualmente."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.1/GhostView_1.0.1_x64-setup.exe",
-        "assetName":  "GhostView_1.0.1_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.1/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "1.0.0",
