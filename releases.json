@@ -1,5 +1,27 @@
 [
     {
+        "version":  "0.8.2",
+        "date":  "2026-12-17",
+        "title":  "Fix Real do Roteamento Tor (SOCKS5h + Ambiente WebView2 Isolado)",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Verificador de IP agora roteia pelo túnel socks5h://127.0.0.1:19050 quando o Tor está ativo (mostra o IP/País real do nó de saída Tor)."
+                        },
+                        {
+                            "kind":  "fixed",
+                            "text":  "Novas abas com Tor/Proxy ativo agora abrem em ambiente WebView2 isolado com anti-DNS-leak, garantindo a troca real de IP."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Ativação do Tor aguarda Bootstrapped 100% para circuitos prontos imediatamente."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.8.2/GhostView_0.8.2_x64-setup.exe",
+        "assetName":  "GhostView_0.8.2_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.8.2/SHA256SUMS.txt"
+    },
+    {
         "version":  "0.8.1",
         "date":  "2026-12-17",
         "title":  "Monitor de RAM Real ao Vivo (App + Abas WebView2)",
@@ -12,10 +34,7 @@
                             "kind":  "fixed",
                             "text":  "Corrigido o alinhamento do valor em MB e do botão \u0027Liberar RAM\u0027 no card do dashboard."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.8.1/GhostView_0.8.1_x64-setup.exe",
-        "assetName":  "GhostView_0.8.1_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.8.1/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "0.8.0",
