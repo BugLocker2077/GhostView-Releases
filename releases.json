@@ -1,5 +1,19 @@
 [
     {
+        "version":  "0.6.2",
+        "date":  "2026-12-15",
+        "title":  "Fix Global dos Atalhos Ctrl+ dentro das Abas",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Atalhos Ctrl+T, Ctrl+W, Ctrl+Shift+T, Ctrl+L, Ctrl+F, Ctrl+H, Ctrl+R, F5 e Ctrl +/-/0 agora funcionam mesmo quando o foco está dentro do site ou player de vídeo."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.6.2/GhostView_0.6.2_x64-setup.exe",
+        "assetName":  "GhostView_0.6.2_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.6.2/SHA256SUMS.txt"
+    },
+    {
         "version":  "0.6.1",
         "date":  "2026-12-15",
         "title":  "Abas Adaptáveis à Largura da Tela",
@@ -8,10 +22,7 @@
                             "kind":  "improved",
                             "text":  "Ao abrir várias abas, elas encolhem proporcionalmente para caber na largura da janela (estilo Chrome/Brave) antes de rolar."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.6.1/GhostView_0.6.1_x64-setup.exe",
-        "assetName":  "GhostView_0.6.1_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.6.1/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "0.6.0",
