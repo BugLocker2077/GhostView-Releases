@@ -1,5 +1,23 @@
 [
     {
+        "version":  "0.8.1",
+        "date":  "2026-12-17",
+        "title":  "Monitor de RAM Real ao Vivo (App + Abas WebView2)",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Monitor de RAM agora soma ghostview.exe + todos os processos filhos do WebView2 e atualiza ao vivo a cada 2 segundos."
+                        },
+                        {
+                            "kind":  "fixed",
+                            "text":  "Corrigido o alinhamento do valor em MB e do botão \u0027Liberar RAM\u0027 no card do dashboard."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.8.1/GhostView_0.8.1_x64-setup.exe",
+        "assetName":  "GhostView_0.8.1_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.8.1/SHA256SUMS.txt"
+    },
+    {
         "version":  "0.8.0",
         "date":  "2026-12-17",
         "title":  "VPN Sob Demanda: Cloudflare WARP (Rápido) \u0026 Modo Tor (Anonimato) + Verificador de IP",
@@ -20,10 +38,7 @@
                             "kind":  "added",
                             "text":  "Verificador integrado de IP Público, Cidade/País e Provedor (ISP) para confirmar a troca de IP em tempo real."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.8.0/GhostView_0.8.0_x64-setup.exe",
-        "assetName":  "GhostView_0.8.0_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.8.0/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "0.7.0",
