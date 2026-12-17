@@ -1,5 +1,27 @@
 [
     {
+        "version":  "0.7.0",
+        "date":  "2026-12-17",
+        "title":  "Cofre Criptografado AES-256-GCM: Favoritos (★) \u0026 Gerenciador de Senhas com Auto-Fill (🔑)",
+        "changes":  [
+                        {
+                            "kind":  "added",
+                            "text":  "Cofre criptografado com AES-256-GCM + PBKDF2-HMAC-SHA256 (200k iterações) que trava e limpa a RAM automaticamente no Botão de Pânico."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Favoritos com botão de estrela ★ na barra de endereço, busca instantânea e atalho Ctrl+Shift+B."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Gerenciador de usuários e senhas com gerador de senha forte (20 caracteres) e botão de preenchimento automático 🔑 na barra de endereço."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.7.0/GhostView_0.7.0_x64-setup.exe",
+        "assetName":  "GhostView_0.7.0_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.7.0/SHA256SUMS.txt"
+    },
+    {
         "version":  "0.6.2",
         "date":  "2026-12-15",
         "title":  "Fix Global dos Atalhos Ctrl+ dentro das Abas",
@@ -8,10 +30,7 @@
                             "kind":  "fixed",
                             "text":  "Atalhos Ctrl+T, Ctrl+W, Ctrl+Shift+T, Ctrl+L, Ctrl+F, Ctrl+H, Ctrl+R, F5 e Ctrl +/-/0 agora funcionam mesmo quando o foco está dentro do site ou player de vídeo."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.6.2/GhostView_0.6.2_x64-setup.exe",
-        "assetName":  "GhostView_0.6.2_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.6.2/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "0.6.1",
