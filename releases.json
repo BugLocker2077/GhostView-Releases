@@ -1,5 +1,31 @@
 [
     {
+        "version":  "0.8.0",
+        "date":  "2026-12-17",
+        "title":  "VPN Sob Demanda: Cloudflare WARP (Rápido) \u0026 Modo Tor (Anonimato) + Verificador de IP",
+        "changes":  [
+                        {
+                            "kind":  "added",
+                            "text":  "Nova aba \u0027VPN \u0026 Rede\u0027 e botão rápido \u0027VPN\u0027 na barra superior (ambos desligados por padrão — ligue e desligue quando quiser)."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Integração Cloudflare WARP (WireGuard rápido para vídeos/lives) com instalador em 1 clique e botão Ligar/Desligar."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Integração Modo Tor (Tor Expert Bundle oficial) com túnel local efêmero, botão Ligar/Desligar e encerramento automático no Pânico/Saída."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Verificador integrado de IP Público, Cidade/País e Provedor (ISP) para confirmar a troca de IP em tempo real."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.8.0/GhostView_0.8.0_x64-setup.exe",
+        "assetName":  "GhostView_0.8.0_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.8.0/SHA256SUMS.txt"
+    },
+    {
         "version":  "0.7.0",
         "date":  "2026-12-17",
         "title":  "Cofre Criptografado AES-256-GCM: Favoritos (★) \u0026 Gerenciador de Senhas com Auto-Fill (🔑)",
@@ -16,10 +42,7 @@
                             "kind":  "added",
                             "text":  "Gerenciador de usuários e senhas com gerador de senha forte (20 caracteres) e botão de preenchimento automático 🔑 na barra de endereço."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.7.0/GhostView_0.7.0_x64-setup.exe",
-        "assetName":  "GhostView_0.7.0_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.7.0/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "0.6.2",
