@@ -1,5 +1,31 @@
 [
     {
+        "version":  "0.9.0",
+        "date":  "2026-12-17",
+        "title":  "Tela Dividida (Split View), Popups Flutuantes (VPN/Escudo/REC/Print) \u0026 Configs Salvas no Cofre",
+        "changes":  [
+                        {
+                            "kind":  "added",
+                            "text":  "Tela Dividida (Split View): veja 2 abas lado a lado na mesma janela pelo botão na barra ou botão direito na aba."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "VPN, Escudo Anti-Ad, Downloads, Gravar Aba e Print agora abrem em popups flutuantes sem ocultar a página ou interromper vídeos."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Preferências do navegador agora são salvas criptografadas no Cofre AES-256-GCM e restauradas ao destravar com sua senha mestra."
+                        },
+                        {
+                            "kind":  "fixed",
+                            "text":  "Digitar uma URL/pesquisa ou trocar de aba enquanto Configurações estão abertas agora fecha o painel e navega imediatamente."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.9.0/GhostView_0.9.0_x64-setup.exe",
+        "assetName":  "GhostView_0.9.0_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.9.0/SHA256SUMS.txt"
+    },
+    {
         "version":  "0.8.2",
         "date":  "2026-12-17",
         "title":  "Fix Real do Roteamento Tor (SOCKS5h + Ambiente WebView2 Isolado)",
@@ -16,10 +42,7 @@
                             "kind":  "improved",
                             "text":  "Ativação do Tor aguarda Bootstrapped 100% para circuitos prontos imediatamente."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.8.2/GhostView_0.8.2_x64-setup.exe",
-        "assetName":  "GhostView_0.8.2_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.8.2/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "0.8.1",
