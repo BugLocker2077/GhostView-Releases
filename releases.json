@@ -1,5 +1,31 @@
 [
     {
+        "version":  "1.0.0",
+        "date":  "2026-12-17",
+        "title":  "GhostView 1.0 — Aba de Configurações Real, Split View Redimensionável/Invertível, Menu Inteligente na URL \u0026 Ícone Restaurar",
+        "changes":  [
+                        {
+                            "kind":  "added",
+                            "text":  "Configurações agora abrem como uma aba real (⚙ Configurações) na barra de abas — alterne livremente entre sites e ajustes."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Controles de Tela Dividida (Split View): inverta os lados (⇄) e ajuste a proporção (◀ 50% ▶) entre 25% e 75% em tempo real."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Menu de botão direito inteligente na barra de endereços: \u0027Colar e ir/pesquisar\u0027, \u0027Copiar URL da aba\u0027, Recortar, Copiar, Colar e Reabrir aba fechada."
+                        },
+                        {
+                            "kind":  "fixed",
+                            "text":  "Botão Maximizar/Restaurar ao lado do Fechar agora alterna corretamente entre os ícones □ e ❐."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.0/GhostView_1.0.0_x64-setup.exe",
+        "assetName":  "GhostView_1.0.0_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.0/SHA256SUMS.txt"
+    },
+    {
         "version":  "0.9.0",
         "date":  "2026-12-17",
         "title":  "Tela Dividida (Split View), Popups Flutuantes (VPN/Escudo/REC/Print) \u0026 Configs Salvas no Cofre",
@@ -20,10 +46,7 @@
                             "kind":  "fixed",
                             "text":  "Digitar uma URL/pesquisa ou trocar de aba enquanto Configurações estão abertas agora fecha o painel e navega imediatamente."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.9.0/GhostView_0.9.0_x64-setup.exe",
-        "assetName":  "GhostView_0.9.0_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v0.9.0/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "0.8.2",
