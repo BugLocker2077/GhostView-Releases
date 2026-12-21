@@ -1,5 +1,27 @@
 [
     {
+        "version":  "1.0.5",
+        "date":  "2026-12-21",
+        "title":  "Paridade Total com o Stitch: Configurações, Cofre, Popups Flutuantes \u0026 Menus",
+        "changes":  [
+                        {
+                            "kind":  "improved",
+                            "text":  "Botões primários em esmeralda sólido (#22C55E), secundários em #292A2E e inputs/selects escuros recuados (#0D0E12) em todas as janelas."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Ícones vetoriais SVG limpos no Cofre (sem emojis) e pílula tática fixa \u0027RAM Efêmera • XX MB\u0027 no rodapé da sidebar de Configurações."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Card flutuante \u0027Salvar login no Cofre?\u0027, menus de botão direito e barra Ctrl+F unificados no sistema Quiet Graphite com sombra contida."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.5/GhostView_1.0.5_x64-setup.exe",
+        "assetName":  "GhostView_1.0.5_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.5/SHA256SUMS.txt"
+    },
+    {
         "version":  "1.0.4",
         "date":  "2026-12-21",
         "title":  "Paridade Fiel com o Redesign Stitch: Abas Conectadas, Omnibox Recuada \u0026 Controles Táticos",
@@ -16,10 +38,7 @@
                             "kind":  "improved",
                             "text":  "Controles táticos fiéis ao Stitch: pílula • VPN, Escudo em verde sólido (#175428), divisória vertical, OCULTAR elevado e PÂNICO em vermelho sólido (#DC2626)."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.4/GhostView_1.0.4_x64-setup.exe",
-        "assetName":  "GhostView_1.0.4_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.4/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "1.0.3",
