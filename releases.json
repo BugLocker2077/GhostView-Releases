@@ -1,5 +1,23 @@
 [
     {
+        "version":  "1.0.7",
+        "date":  "2026-12-21",
+        "title":  "Picture-in-Picture Inteligente: Botão no Canto Esquerdo do Vídeo \u0026 Voltar para a Aba",
+        "changes":  [
+                        {
+                            "kind":  "added",
+                            "text":  "Botão discreto de PiP no canto superior esquerdo ao passar o mouse sobre qualquer vídeo (em Shadow DOM isolado no estilo Quiet Graphite)."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Voltar para a aba do vídeo automaticamente ao clicar em \u0027Voltar para a guia\u0027 na janela do Picture-in-Picture."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.7/GhostView_1.0.7_x64-setup.exe",
+        "assetName":  "GhostView_1.0.7_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.7/SHA256SUMS.txt"
+    },
+    {
         "version":  "1.0.6",
         "date":  "2026-12-21",
         "title":  "Paridade Visual 1:1 Verificada com o Stitch (Cofre, Configurações \u0026 Popups)",
@@ -16,10 +34,7 @@
                             "kind":  "fixed",
                             "text":  "Corrigida a altura achatada dos inputs em formulários verticais (34px fixos) e ajustado o layout do popup flutuante \u0027Salvar login no Cofre?\u0027."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.6/GhostView_1.0.6_x64-setup.exe",
-        "assetName":  "GhostView_1.0.6_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.6/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "1.0.5",
