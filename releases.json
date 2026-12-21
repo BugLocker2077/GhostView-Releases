@@ -1,5 +1,27 @@
 [
     {
+        "version":  "1.0.4",
+        "date":  "2026-12-21",
+        "title":  "Paridade Fiel com o Redesign Stitch: Abas Conectadas, Omnibox Recuada \u0026 Controles Táticos",
+        "changes":  [
+                        {
+                            "kind":  "improved",
+                            "text":  "Aba ativa conectada diretamente à barra de navegação (cantos arredondados no topo, sem borda inferior nem linha verde), com faixa de abas #0D0E12 e barra de navegação #1E1F24."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Omnibox escura recuada (#0D0E12), marca GhostView em branco limpo e setas horizontais de navegação (← →)."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Controles táticos fiéis ao Stitch: pílula • VPN, Escudo em verde sólido (#175428), divisória vertical, OCULTAR elevado e PÂNICO em vermelho sólido (#DC2626)."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.4/GhostView_1.0.4_x64-setup.exe",
+        "assetName":  "GhostView_1.0.4_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.4/SHA256SUMS.txt"
+    },
+    {
         "version":  "1.0.3",
         "date":  "2026-12-21",
         "title":  "Redesign Visual Quiet Graphite \u0026 Cofre Inteligente (Auto-Login, Reset \u0026 Troca de Senha)",
@@ -20,10 +42,7 @@
                             "kind":  "added",
                             "text":  "Aviso de criptografia sem recuperação ao criar a senha mestra, botão \u0027Esqueci a senha — Resetar Cofre\u0027 (confirmação dupla) e \u0027Alterar senha mestra\u0027 mantendo todos os dados."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.3/GhostView_1.0.3_x64-setup.exe",
-        "assetName":  "GhostView_1.0.3_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.3/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "1.0.2",
