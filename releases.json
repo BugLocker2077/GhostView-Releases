@@ -1,483 +1,480 @@
 [
     {
-        "tag_name":  "v1.0.3",
-        "name":  "GhostView v1.0.3 — Redesign Quiet Graphite \u0026 Cofre Inteligente",
-        "published_at":  "2026-12-21T14:00:00Z",
-        "html_url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/tag/v1.0.3",
-        "body":  "- Redesign Visual Quiet Graphite + Tactical Instrument: superficies em grafite fosco em 5 niveis, tipografia tabular, Nova Aba ultralimpa sem glow neon e 5 temas refinados.\n- Deteccao automatica de login com card flutuante para salvar/atualizar no Cofre (incluindo desbloqueio inline).\n- Identificacao automatica do site ao voltar (badge Login/contagem, seletor flutuante e destaque \u0027Site atual\u0027).\n- Aviso Zero-Knowledge, botao \u0027Esqueci a senha - Resetar Cofre\u0027 (confirmacao dupla) e \u0027Alterar senha mestra\u0027.",
-        "assets":  [
-                       {
-                           "name":  "GhostView_1.0.3_x64-setup.exe",
-                           "browser_download_url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.3/GhostView_1.0.3_x64-setup.exe"
-                       },
-                       {
-                           "name":  "GhostView-Portable-x64.exe",
-                           "browser_download_url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.3/GhostView-Portable-x64.exe"
-                       },
-                       {
-                           "name":  "SHA256SUMS.txt",
-                           "browser_download_url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.3/SHA256SUMS.txt"
-                       }
-                   ]
+        "version":  "1.0.3",
+        "date":  "2026-12-21",
+        "title":  "Redesign Visual Quiet Graphite \u0026 Cofre Inteligente (Auto-Login, Reset \u0026 Troca de Senha)",
+        "changes":  [
+                        {
+                            "kind":  "improved",
+                            "text":  "Redesign Quiet Graphite + Tactical Instrument: superfícies em grafite fosco em 5 níveis, tipografia tabular nos contadores, Nova Aba ultralimpa sem glow neon e todos os 5 temas refinados."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Detecção automática de login em sites com card flutuante para salvar ou atualizar a senha no Cofre (incluindo destravar inline)."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Identificação automática do site ao voltar: badge Login/contagem na barra de URL, seletor flutuante para múltiplas contas e destaque \u0027Site atual\u0027 no Cofre."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Aviso de criptografia sem recuperação ao criar a senha mestra, botão \u0027Esqueci a senha — Resetar Cofre\u0027 (confirmação dupla) e \u0027Alterar senha mestra\u0027 mantendo todos os dados."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.3/GhostView_1.0.3_x64-setup.exe",
+        "assetName":  "GhostView_1.0.3_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.3/SHA256SUMS.txt"
     },
     {
-        "value":  [
-                      {
-                          "version":  "1.0.2",
-                          "date":  "2026-12-17",
-                          "title":  "Otimização Massiva de RAM (1 Ambiente WebView2) \u0026 Medidor PrivateUsage Real",
-                          "changes":  [
-                                          {
-                                              "kind":  "improved",
-                                              "text":  "Chrome e abas padrão agora compartilham 1 único ambiente WebView2 (corta os processos pela metade e economiza ~150 MB de RAM real)."
-                                          },
-                                          {
-                                              "kind":  "fixed",
-                                              "text":  "Medidor de RAM migrado para PrivateUsage (elimina a dupla contagem da msedge.dll compartilhada entre processos filhos)."
-                                          }
-                                      ],
-                          "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.2/GhostView_1.0.2_x64-setup.exe",
-                          "assetName":  "GhostView_1.0.2_x64-setup.exe",
-                          "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.2/SHA256SUMS.txt"
-                      },
-                      {
-                          "version":  "1.0.1",
-                          "date":  "2026-12-17",
-                          "title":  "Fix: Aba Configurações Permanece Aberta ao Trocar de Aba",
-                          "changes":  [
-                                          {
-                                              "kind":  "fixed",
-                                              "text":  "Clicar em outra aba ou abrir nova aba não fecha mais a aba ⚙ Configurações automaticamente — ela fica aberta até você fechá-la manualmente."
-                                          }
-                                      ]
-                      },
-                      {
-                          "version":  "1.0.0",
-                          "date":  "2026-12-17",
-                          "title":  "GhostView 1.0 — Aba de Configurações Real, Split View Redimensionável/Invertível, Menu Inteligente na URL \u0026 Ícone Restaurar",
-                          "changes":  [
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Configurações agora abrem como uma aba real (⚙ Configurações) na barra de abas — alterne livremente entre sites e ajustes."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Controles de Tela Dividida (Split View): inverta os lados (⇄) e ajuste a proporção (◀ 50% ▶) entre 25% e 75% em tempo real."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Menu de botão direito inteligente na barra de endereços: \u0027Colar e ir/pesquisar\u0027, \u0027Copiar URL da aba\u0027, Recortar, Copiar, Colar e Reabrir aba fechada."
-                                          },
-                                          {
-                                              "kind":  "fixed",
-                                              "text":  "Botão Maximizar/Restaurar ao lado do Fechar agora alterna corretamente entre os ícones □ e ❐."
-                                          }
-                                      ]
-                      },
-                      {
-                          "version":  "0.9.0",
-                          "date":  "2026-12-17",
-                          "title":  "Tela Dividida (Split View), Popups Flutuantes (VPN/Escudo/REC/Print) \u0026 Configs Salvas no Cofre",
-                          "changes":  [
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Tela Dividida (Split View): veja 2 abas lado a lado na mesma janela pelo botão na barra ou botão direito na aba."
-                                          },
-                                          {
-                                              "kind":  "improved",
-                                              "text":  "VPN, Escudo Anti-Ad, Downloads, Gravar Aba e Print agora abrem em popups flutuantes sem ocultar a página ou interromper vídeos."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Preferências do navegador agora são salvas criptografadas no Cofre AES-256-GCM e restauradas ao destravar com sua senha mestra."
-                                          },
-                                          {
-                                              "kind":  "fixed",
-                                              "text":  "Digitar uma URL/pesquisa ou trocar de aba enquanto Configurações estão abertas agora fecha o painel e navega imediatamente."
-                                          }
-                                      ]
-                      },
-                      {
-                          "version":  "0.8.2",
-                          "date":  "2026-12-17",
-                          "title":  "Fix Real do Roteamento Tor (SOCKS5h + Ambiente WebView2 Isolado)",
-                          "changes":  [
-                                          {
-                                              "kind":  "fixed",
-                                              "text":  "Verificador de IP agora roteia pelo túnel socks5h://127.0.0.1:19050 quando o Tor está ativo (mostra o IP/País real do nó de saída Tor)."
-                                          },
-                                          {
-                                              "kind":  "fixed",
-                                              "text":  "Novas abas com Tor/Proxy ativo agora abrem em ambiente WebView2 isolado com anti-DNS-leak, garantindo a troca real de IP."
-                                          },
-                                          {
-                                              "kind":  "improved",
-                                              "text":  "Ativação do Tor aguarda Bootstrapped 100% para circuitos prontos imediatamente."
-                                          }
-                                      ]
-                      },
-                      {
-                          "version":  "0.8.1",
-                          "date":  "2026-12-17",
-                          "title":  "Monitor de RAM Real ao Vivo (App + Abas WebView2)",
-                          "changes":  [
-                                          {
-                                              "kind":  "fixed",
-                                              "text":  "Monitor de RAM agora soma ghostview.exe + todos os processos filhos do WebView2 e atualiza ao vivo a cada 2 segundos."
-                                          },
-                                          {
-                                              "kind":  "fixed",
-                                              "text":  "Corrigido o alinhamento do valor em MB e do botão \u0027Liberar RAM\u0027 no card do dashboard."
-                                          }
-                                      ]
-                      },
-                      {
-                          "version":  "0.8.0",
-                          "date":  "2026-12-17",
-                          "title":  "VPN Sob Demanda: Cloudflare WARP (Rápido) \u0026 Modo Tor (Anonimato) + Verificador de IP",
-                          "changes":  [
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Nova aba \u0027VPN \u0026 Rede\u0027 e botão rápido \u0027VPN\u0027 na barra superior (ambos desligados por padrão — ligue e desligue quando quiser)."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Integração Cloudflare WARP (WireGuard rápido para vídeos/lives) com instalador em 1 clique e botão Ligar/Desligar."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Integração Modo Tor (Tor Expert Bundle oficial) com túnel local efêmero, botão Ligar/Desligar e encerramento automático no Pânico/Saída."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Verificador integrado de IP Público, Cidade/País e Provedor (ISP) para confirmar a troca de IP em tempo real."
-                                          }
-                                      ]
-                      },
-                      {
-                          "version":  "0.7.0",
-                          "date":  "2026-12-17",
-                          "title":  "Cofre Criptografado AES-256-GCM: Favoritos (★) \u0026 Gerenciador de Senhas com Auto-Fill (🔑)",
-                          "changes":  [
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Cofre criptografado com AES-256-GCM + PBKDF2-HMAC-SHA256 (200k iterações) que trava e limpa a RAM automaticamente no Botão de Pânico."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Favoritos com botão de estrela ★ na barra de endereço, busca instantânea e atalho Ctrl+Shift+B."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Gerenciador de usuários e senhas com gerador de senha forte (20 caracteres) e botão de preenchimento automático 🔑 na barra de endereço."
-                                          }
-                                      ]
-                      },
-                      {
-                          "version":  "0.6.2",
-                          "date":  "2026-12-15",
-                          "title":  "Fix Global dos Atalhos Ctrl+ dentro das Abas",
-                          "changes":  [
-                                          {
-                                              "kind":  "fixed",
-                                              "text":  "Atalhos Ctrl+T, Ctrl+W, Ctrl+Shift+T, Ctrl+L, Ctrl+F, Ctrl+H, Ctrl+R, F5 e Ctrl +/-/0 agora funcionam mesmo quando o foco está dentro do site ou player de vídeo."
-                                          }
-                                      ]
-                      },
-                      {
-                          "version":  "0.6.1",
-                          "date":  "2026-12-15",
-                          "title":  "Abas Adaptáveis à Largura da Tela",
-                          "changes":  [
-                                          {
-                                              "kind":  "improved",
-                                              "text":  "Ao abrir várias abas, elas encolhem proporcionalmente para caber na largura da janela (estilo Chrome/Brave) antes de rolar."
-                                          }
-                                      ]
-                      },
-                      {
-                          "version":  "0.6.0",
-                          "date":  "2026-12-15",
-                          "title":  "DoH Nativo, Monitor de RAM, Smart RAM Guard, Seletor de Qualidade HLS, Anti-Fingerprinting, Proxy \u0026 Favicons",
-                          "changes":  [
-                                          {
-                                              "kind":  "improved",
-                                              "text":  "Limites de cache de mídia/disco no WebView2, Smart RAM Guard (teto de abas vivas) e debounce de 150ms em títulos de lives."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "DNS-over-HTTPS (Cloudflare/Quad9/Google), Anti-Fingerprinting (Canvas/CPU) e Proxy da Sessão (HTTP/SOCKS5/Tor) nas Configurações."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Monitor de RAM ao vivo no dashboard com botão \u0027Liberar RAM\u0027 em 1 clique."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Seletor de qualidade HLS (HD ▾) para baixar 1080p/720p/480p direto no popup de Downloads."
-                                          },
-                                          {
-                                              "kind":  "improved",
-                                              "text":  "Favicons, spinner de carregamento e ícone de áudio inteligente (só aparece quando a aba toca som ou está mutada)."
-                                          }
-                                      ]
-                      },
-                      {
-                          "version":  "0.5.3",
-                          "date":  "2026-12-15",
-                          "title":  "Fix de Links Clicados em Buscadores/Agregadores (Sem Tela Preta)",
-                          "changes":  [
-                                          {
-                                              "kind":  "fixed",
-                                              "text":  "Clicar em links a partir de buscadores ou agregadores não aciona mais falsos bloqueios $third-party no documento principal (carrega de primeira sem precisar recarregar)."
-                                          }
-                                      ]
-                      },
-                      {
-                          "version":  "0.5.2",
-                          "date":  "2026-12-15",
-                          "title":  "Fix de Tela Preta ao Minimizar/Restaurar Configurações",
-                          "changes":  [
-                                          {
-                                              "kind":  "fixed",
-                                              "text":  "Corrigida a tela preta que aparecia ao minimizar e restaurar a janela com Configurações (ou painéis internos) abertos."
-                                          }
-                                      ]
-                      },
-                      {
-                          "version":  "0.5.1",
-                          "date":  "2026-12-15",
-                          "title":  "Ajuste Visual dos Cartões de Tema \u0026 Grid de Privacidade",
-                          "changes":  [
-                                          {
-                                              "kind":  "fixed",
-                                              "text":  "Corrigida a altura dos cartões de tema nas Configurações para que preview e título fiquem perfeitamente enquadrados."
-                                          },
-                                          {
-                                              "kind":  "improved",
-                                              "text":  "Auditoria de Privacidade agora usa grid responsivo em 2 colunas em telas largas."
-                                          }
-                                      ]
-                      },
-                      {
-                          "version":  "0.5.0",
-                          "date":  "2026-12-15",
-                          "title":  "Configurações em Tela Cheia, Popup Downloads Polido, Ctrl+F, Mute/Zoom/Dark por Aba \u0026 Histórico em RAM",
-                          "changes":  [
-                                          {
-                                              "kind":  "improved",
-                                              "text":  "Configurações agora abrem em tela cheia com sidebar fixa, dashboard de status, cartões visuais de tema, scrollbar escura e aba Atalhos."
-                                          },
-                                          {
-                                              "kind":  "fixed",
-                                              "text":  "Popup flutuante de Downloads redesenhado sem espaço vazio e corrigido o bug de reabrir ao clicar no mesmo botão para fechar."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Buscar na página (Ctrl+F), Mudo individual por aba, Zoom por aba (Ctrl +/-/0) e Forçar Modo Escuro (☾) na barra de URL."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Histórico efêmero da sessão em RAM (Ctrl+H) e menu de botão direito na barra/abas com Reabrir aba fechada (Ctrl+Shift+T), Duplicar, Hibernar e Fechar outras."
-                                          }
-                                      ]
-                      },
-                      {
-                          "version":  "0.4.3",
-                          "date":  "2026-12-15",
-                          "title":  "Gravação Contínua de Lives HLS com Botão Parar \u0026 Updates sem HTTP 403",
-                          "changes":  [
-                                          {
-                                              "kind":  "fixed",
-                                              "text":  "Streams ao vivo (.m3u8) não duplicam mais na lista do sniffer (ignora parâmetros temporários de cache-busting)."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Gravação contínua de lives HLS com contador em tempo real e botão \u0027⏹ Parar\u0027 no painel de Downloads."
-                                          },
-                                          {
-                                              "kind":  "fixed",
-                                              "text":  "Remux FFmpeg agora zera o timestamp da live para 00:00:00 (corrige vídeos vazios ou com duração falsa de horas)."
-                                          },
-                                          {
-                                              "kind":  "fixed",
-                                              "text":  "Feed de atualizações migrado para releases.json via raw.githubusercontent.com (elimina o erro HTTP 403 de limite da API do GitHub)."
-                                          }
-                                      ]
-                      },
-                      {
-                          "version":  "0.4.2",
-                          "date":  "2026-12-12",
-                          "title":  "Atualizações Automáticas via Repositório Público de Releases",
-                          "changes":  [
-                                          {
-                                              "kind":  "fixed",
-                                              "text":  "Verificador de atualizações agora usa o repositório público GhostView-Releases (corrige o erro HTTP 403)."
-                                          },
-                                          {
-                                              "kind":  "improved",
-                                              "text":  "Mensagem clara quando o limite de verificações do GitHub é atingido."
-                                          }
-                                      ]
-                      },
-                      {
-                          "version":  "0.4.1",
-                          "date":  "2026-12-12",
-                          "title":  "Fix da Barra de URL entre Abas \u0026 Instalador FFmpeg em 1 Clique nas Configurações",
-                          "changes":  [
-                                          {
-                                              "kind":  "fixed",
-                                              "text":  "Selecionar uma URL na barra de endereços e trocar de aba agora sincroniza corretamente com a nova aba."
-                                          },
-                                          {
-                                              "kind":  "improved",
-                                              "text":  "Status e botão Instalar FFmpeg (conversão automática .ts → .mp4) integrados em Configurações → Geral."
-                                          }
-                                      ]
-                      },
-                      {
-                          "version":  "0.4.0",
-                          "date":  "2026-12-12",
-                          "title":  "Auto-Updater Silencioso em 1 Clique (SHA-256) \u0026 Memória de Volume em Vídeos",
-                          "changes":  [
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Atualização em 1 clique dentro do app: baixa o instalador com progresso, valida SHA-256, instala silenciosamente e reinicia o GhostView."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Volume inicial de vídeos em 40% (configurável) + memória automática do volume ajustado na stream para todas as novas abas da sessão."
-                                          }
-                                      ]
-                      },
-                      {
-                          "version":  "0.3.2",
-                          "date":  "2026-12-12",
-                          "title":  "Menu de Contexto GhostView, Abas em Segundo Plano \u0026 Otimização de Vídeos",
-                          "changes":  [
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Menu de botão direito limpo e exclusivo do GhostView (Abrir em 2º plano, PiP e Print rápido)."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Links abertos em nova aba agora carregam em segundo plano sem tirar o foco da aba atual."
-                                          },
-                                          {
-                                              "kind":  "improved",
-                                              "text":  "Otimizações para vídeos fluidos: anti-overlay em requestIdleCallback, throttle de IPC (250ms), fast-path para segmentos .ts/.m4s e limite Range de 2 MB no preview."
-                                          },
-                                          {
-                                              "kind":  "improved",
-                                              "text":  "Verificador de atualizações conectado ao repositório oficial BugLocker2077/GhostView."
-                                          }
-                                      ]
-                      },
-                      {
-                          "version":  "0.3.1",
-                          "date":  "2026-12-12",
-                          "title":  "Zero Flash em Novas Abas, Fix da Barra de URL, Arte NSIS \u0026 GitHub Release",
-                          "changes":  [
-                                          {
-                                              "kind":  "fixed",
-                                              "text":  "Digitar um site na barra de endereços e pressionar Enter agora sempre carrega de forma confiável."
-                                          },
-                                          {
-                                              "kind":  "fixed",
-                                              "text":  "Eliminado o flash branco ao abrir novas abas e o popup flutuante de downloads (agora fecha ao clicar fora)."
-                                          },
-                                          {
-                                              "kind":  "fixed",
-                                              "text":  "Arte lateral e cabeçalho do instalador NSIS atualizados para o ícone oficial em névoa ondulada."
-                                          },
-                                          {
-                                              "kind":  "improved",
-                                              "text":  "Abas reproduzindo áudio/stream em segundo plano não hibernam automaticamente."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Repositório pronto para GitHub com README, licença MIT e workflow automático de releases."
-                                          }
-                                      ]
-                      },
-                      {
-                          "version":  "0.3.0",
-                          "date":  "2026-12-11",
-                          "title":  "Downloads Flutuantes, Arrastar Abas, Picture-in-Picture, Temas \u0026 Novos Ícones",
-                          "changes":  [
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Bloco flutuante de Downloads e Streams sem esconder ou interromper a aba em exibição."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Arrastar e soltar abas na barra superior para reordenar livremente."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Botão Picture-in-Picture (PiP) na barra para destacar vídeos com 1 clique."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "5 temas escuros em tempo real (Obsidian, Midnight, Crimson, Amethyst e OLED)."
-                                          },
-                                          {
-                                              "kind":  "improved",
-                                              "text":  "Conjunto completo de ícones da barra superior renovado com traço vetorial uniforme."
-                                          }
-                                      ]
-                      },
-                      {
-                          "version":  "0.2.0",
-                          "date":  "2026-12-11",
-                          "title":  "Atualizações Automáticas, Changelog Cumulativo \u0026 Nova UI de Configurações",
-                          "changes":  [
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Busca automática de atualizações ao abrir o GhostView + botão manual Verificar atualizações."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Changelog cumulativo integrado que mostra todas as mudanças acumuladas mesmo pulando várias versões."
-                                          },
-                                          {
-                                              "kind":  "improved",
-                                              "text":  "Nova tela de Configurações redesenhada com menu lateral (Geral, Privacidade, Atualizações \u0026 Changelog)."
-                                          }
-                                      ]
-                      },
-                      {
-                          "version":  "0.1.0",
-                          "date":  "2026-12-10",
-                          "title":  "Lançamento Inicial do GhostView Browser",
-                          "changes":  [
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Multiabas reais em sessão 100% efêmera (zero persistência em disco) com hibernação automática de abas."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Motor adblock-rust (Brave) em nível de rede com EasyList + EasyPrivacy em RAM, anti-pop-up e anti-overlay."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Botão de Pânico (Ctrl+Shift+X / ESC duplo) com mute imediato e modo Ocultar ou Sair."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Print nativo da viewport (com modo zero-disco) e gravação de aba (.webm) sem diálogo de telas."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Sniffer .m3u8/.mp4/.webm, mini-player com proxy anti-403/CORS e downloader nativo em Rust."
-                                          },
-                                          {
-                                              "kind":  "added",
-                                              "text":  "Página inicial dark própria (gvhome://), ícones em névoa ondulada e instalador Windows NSIS personalizado."
-                                          }
-                                      ]
-                      }
-                  ],
-        "Count":  24
+        "version":  "1.0.2",
+        "date":  "2026-12-17",
+        "title":  "Otimização Massiva de RAM (1 Ambiente WebView2) \u0026 Medidor PrivateUsage Real",
+        "changes":  [
+                        {
+                            "kind":  "improved",
+                            "text":  "Chrome e abas padrão agora compartilham 1 único ambiente WebView2 (corta os processos pela metade e economiza ~150 MB de RAM real)."
+                        },
+                        {
+                            "kind":  "fixed",
+                            "text":  "Medidor de RAM migrado para PrivateUsage (elimina a dupla contagem da msedge.dll compartilhada entre processos filhos)."
+                        }
+                    ]
+    },
+    {
+        "version":  "1.0.1",
+        "date":  "2026-12-17",
+        "title":  "Fix: Aba Configurações Permanece Aberta ao Trocar de Aba",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Clicar em outra aba ou abrir nova aba não fecha mais a aba ⚙ Configurações automaticamente — ela fica aberta até você fechá-la manualmente."
+                        }
+                    ]
+    },
+    {
+        "version":  "1.0.0",
+        "date":  "2026-12-17",
+        "title":  "GhostView 1.0 — Aba de Configurações Real, Split View Redimensionável/Invertível, Menu Inteligente na URL \u0026 Ícone Restaurar",
+        "changes":  [
+                        {
+                            "kind":  "added",
+                            "text":  "Configurações agora abrem como uma aba real (⚙ Configurações) na barra de abas — alterne livremente entre sites e ajustes."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Controles de Tela Dividida (Split View): inverta os lados (⇄) e ajuste a proporção (◀ 50% ▶) entre 25% e 75% em tempo real."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Menu de botão direito inteligente na barra de endereços: \u0027Colar e ir/pesquisar\u0027, \u0027Copiar URL da aba\u0027, Recortar, Copiar, Colar e Reabrir aba fechada."
+                        },
+                        {
+                            "kind":  "fixed",
+                            "text":  "Botão Maximizar/Restaurar ao lado do Fechar agora alterna corretamente entre os ícones □ e ❐."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.9.0",
+        "date":  "2026-12-17",
+        "title":  "Tela Dividida (Split View), Popups Flutuantes (VPN/Escudo/REC/Print) \u0026 Configs Salvas no Cofre",
+        "changes":  [
+                        {
+                            "kind":  "added",
+                            "text":  "Tela Dividida (Split View): veja 2 abas lado a lado na mesma janela pelo botão na barra ou botão direito na aba."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "VPN, Escudo Anti-Ad, Downloads, Gravar Aba e Print agora abrem em popups flutuantes sem ocultar a página ou interromper vídeos."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Preferências do navegador agora são salvas criptografadas no Cofre AES-256-GCM e restauradas ao destravar com sua senha mestra."
+                        },
+                        {
+                            "kind":  "fixed",
+                            "text":  "Digitar uma URL/pesquisa ou trocar de aba enquanto Configurações estão abertas agora fecha o painel e navega imediatamente."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.8.2",
+        "date":  "2026-12-17",
+        "title":  "Fix Real do Roteamento Tor (SOCKS5h + Ambiente WebView2 Isolado)",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Verificador de IP agora roteia pelo túnel socks5h://127.0.0.1:19050 quando o Tor está ativo (mostra o IP/País real do nó de saída Tor)."
+                        },
+                        {
+                            "kind":  "fixed",
+                            "text":  "Novas abas com Tor/Proxy ativo agora abrem em ambiente WebView2 isolado com anti-DNS-leak, garantindo a troca real de IP."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Ativação do Tor aguarda Bootstrapped 100% para circuitos prontos imediatamente."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.8.1",
+        "date":  "2026-12-17",
+        "title":  "Monitor de RAM Real ao Vivo (App + Abas WebView2)",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Monitor de RAM agora soma ghostview.exe + todos os processos filhos do WebView2 e atualiza ao vivo a cada 2 segundos."
+                        },
+                        {
+                            "kind":  "fixed",
+                            "text":  "Corrigido o alinhamento do valor em MB e do botão \u0027Liberar RAM\u0027 no card do dashboard."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.8.0",
+        "date":  "2026-12-17",
+        "title":  "VPN Sob Demanda: Cloudflare WARP (Rápido) \u0026 Modo Tor (Anonimato) + Verificador de IP",
+        "changes":  [
+                        {
+                            "kind":  "added",
+                            "text":  "Nova aba \u0027VPN \u0026 Rede\u0027 e botão rápido \u0027VPN\u0027 na barra superior (ambos desligados por padrão — ligue e desligue quando quiser)."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Integração Cloudflare WARP (WireGuard rápido para vídeos/lives) com instalador em 1 clique e botão Ligar/Desligar."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Integração Modo Tor (Tor Expert Bundle oficial) com túnel local efêmero, botão Ligar/Desligar e encerramento automático no Pânico/Saída."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Verificador integrado de IP Público, Cidade/País e Provedor (ISP) para confirmar a troca de IP em tempo real."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.7.0",
+        "date":  "2026-12-17",
+        "title":  "Cofre Criptografado AES-256-GCM: Favoritos (★) \u0026 Gerenciador de Senhas com Auto-Fill (🔑)",
+        "changes":  [
+                        {
+                            "kind":  "added",
+                            "text":  "Cofre criptografado com AES-256-GCM + PBKDF2-HMAC-SHA256 (200k iterações) que trava e limpa a RAM automaticamente no Botão de Pânico."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Favoritos com botão de estrela ★ na barra de endereço, busca instantânea e atalho Ctrl+Shift+B."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Gerenciador de usuários e senhas com gerador de senha forte (20 caracteres) e botão de preenchimento automático 🔑 na barra de endereço."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.6.2",
+        "date":  "2026-12-15",
+        "title":  "Fix Global dos Atalhos Ctrl+ dentro das Abas",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Atalhos Ctrl+T, Ctrl+W, Ctrl+Shift+T, Ctrl+L, Ctrl+F, Ctrl+H, Ctrl+R, F5 e Ctrl +/-/0 agora funcionam mesmo quando o foco está dentro do site ou player de vídeo."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.6.1",
+        "date":  "2026-12-15",
+        "title":  "Abas Adaptáveis à Largura da Tela",
+        "changes":  [
+                        {
+                            "kind":  "improved",
+                            "text":  "Ao abrir várias abas, elas encolhem proporcionalmente para caber na largura da janela (estilo Chrome/Brave) antes de rolar."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.6.0",
+        "date":  "2026-12-15",
+        "title":  "DoH Nativo, Monitor de RAM, Smart RAM Guard, Seletor de Qualidade HLS, Anti-Fingerprinting, Proxy \u0026 Favicons",
+        "changes":  [
+                        {
+                            "kind":  "improved",
+                            "text":  "Limites de cache de mídia/disco no WebView2, Smart RAM Guard (teto de abas vivas) e debounce de 150ms em títulos de lives."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "DNS-over-HTTPS (Cloudflare/Quad9/Google), Anti-Fingerprinting (Canvas/CPU) e Proxy da Sessão (HTTP/SOCKS5/Tor) nas Configurações."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Monitor de RAM ao vivo no dashboard com botão \u0027Liberar RAM\u0027 em 1 clique."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Seletor de qualidade HLS (HD ▾) para baixar 1080p/720p/480p direto no popup de Downloads."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Favicons, spinner de carregamento e ícone de áudio inteligente (só aparece quando a aba toca som ou está mutada)."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.5.3",
+        "date":  "2026-12-15",
+        "title":  "Fix de Links Clicados em Buscadores/Agregadores (Sem Tela Preta)",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Clicar em links a partir de buscadores ou agregadores não aciona mais falsos bloqueios $third-party no documento principal (carrega de primeira sem precisar recarregar)."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.5.2",
+        "date":  "2026-12-15",
+        "title":  "Fix de Tela Preta ao Minimizar/Restaurar Configurações",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Corrigida a tela preta que aparecia ao minimizar e restaurar a janela com Configurações (ou painéis internos) abertos."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.5.1",
+        "date":  "2026-12-15",
+        "title":  "Ajuste Visual dos Cartões de Tema \u0026 Grid de Privacidade",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Corrigida a altura dos cartões de tema nas Configurações para que preview e título fiquem perfeitamente enquadrados."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Auditoria de Privacidade agora usa grid responsivo em 2 colunas em telas largas."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.5.0",
+        "date":  "2026-12-15",
+        "title":  "Configurações em Tela Cheia, Popup Downloads Polido, Ctrl+F, Mute/Zoom/Dark por Aba \u0026 Histórico em RAM",
+        "changes":  [
+                        {
+                            "kind":  "improved",
+                            "text":  "Configurações agora abrem em tela cheia com sidebar fixa, dashboard de status, cartões visuais de tema, scrollbar escura e aba Atalhos."
+                        },
+                        {
+                            "kind":  "fixed",
+                            "text":  "Popup flutuante de Downloads redesenhado sem espaço vazio e corrigido o bug de reabrir ao clicar no mesmo botão para fechar."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Buscar na página (Ctrl+F), Mudo individual por aba, Zoom por aba (Ctrl +/-/0) e Forçar Modo Escuro (☾) na barra de URL."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Histórico efêmero da sessão em RAM (Ctrl+H) e menu de botão direito na barra/abas com Reabrir aba fechada (Ctrl+Shift+T), Duplicar, Hibernar e Fechar outras."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.4.3",
+        "date":  "2026-12-15",
+        "title":  "Gravação Contínua de Lives HLS com Botão Parar \u0026 Updates sem HTTP 403",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Streams ao vivo (.m3u8) não duplicam mais na lista do sniffer (ignora parâmetros temporários de cache-busting)."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Gravação contínua de lives HLS com contador em tempo real e botão \u0027⏹ Parar\u0027 no painel de Downloads."
+                        },
+                        {
+                            "kind":  "fixed",
+                            "text":  "Remux FFmpeg agora zera o timestamp da live para 00:00:00 (corrige vídeos vazios ou com duração falsa de horas)."
+                        },
+                        {
+                            "kind":  "fixed",
+                            "text":  "Feed de atualizações migrado para releases.json via raw.githubusercontent.com (elimina o erro HTTP 403 de limite da API do GitHub)."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.4.2",
+        "date":  "2026-12-12",
+        "title":  "Atualizações Automáticas via Repositório Público de Releases",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Verificador de atualizações agora usa o repositório público GhostView-Releases (corrige o erro HTTP 403)."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Mensagem clara quando o limite de verificações do GitHub é atingido."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.4.1",
+        "date":  "2026-12-12",
+        "title":  "Fix da Barra de URL entre Abas \u0026 Instalador FFmpeg em 1 Clique nas Configurações",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Selecionar uma URL na barra de endereços e trocar de aba agora sincroniza corretamente com a nova aba."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Status e botão Instalar FFmpeg (conversão automática .ts → .mp4) integrados em Configurações → Geral."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.4.0",
+        "date":  "2026-12-12",
+        "title":  "Auto-Updater Silencioso em 1 Clique (SHA-256) \u0026 Memória de Volume em Vídeos",
+        "changes":  [
+                        {
+                            "kind":  "added",
+                            "text":  "Atualização em 1 clique dentro do app: baixa o instalador com progresso, valida SHA-256, instala silenciosamente e reinicia o GhostView."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Volume inicial de vídeos em 40% (configurável) + memória automática do volume ajustado na stream para todas as novas abas da sessão."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.3.2",
+        "date":  "2026-12-12",
+        "title":  "Menu de Contexto GhostView, Abas em Segundo Plano \u0026 Otimização de Vídeos",
+        "changes":  [
+                        {
+                            "kind":  "added",
+                            "text":  "Menu de botão direito limpo e exclusivo do GhostView (Abrir em 2º plano, PiP e Print rápido)."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Links abertos em nova aba agora carregam em segundo plano sem tirar o foco da aba atual."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Otimizações para vídeos fluidos: anti-overlay em requestIdleCallback, throttle de IPC (250ms), fast-path para segmentos .ts/.m4s e limite Range de 2 MB no preview."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Verificador de atualizações conectado ao repositório oficial BugLocker2077/GhostView."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.3.1",
+        "date":  "2026-12-12",
+        "title":  "Zero Flash em Novas Abas, Fix da Barra de URL, Arte NSIS \u0026 GitHub Release",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Digitar um site na barra de endereços e pressionar Enter agora sempre carrega de forma confiável."
+                        },
+                        {
+                            "kind":  "fixed",
+                            "text":  "Eliminado o flash branco ao abrir novas abas e o popup flutuante de downloads (agora fecha ao clicar fora)."
+                        },
+                        {
+                            "kind":  "fixed",
+                            "text":  "Arte lateral e cabeçalho do instalador NSIS atualizados para o ícone oficial em névoa ondulada."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Abas reproduzindo áudio/stream em segundo plano não hibernam automaticamente."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Repositório pronto para GitHub com README, licença MIT e workflow automático de releases."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.3.0",
+        "date":  "2026-12-11",
+        "title":  "Downloads Flutuantes, Arrastar Abas, Picture-in-Picture, Temas \u0026 Novos Ícones",
+        "changes":  [
+                        {
+                            "kind":  "added",
+                            "text":  "Bloco flutuante de Downloads e Streams sem esconder ou interromper a aba em exibição."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Arrastar e soltar abas na barra superior para reordenar livremente."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Botão Picture-in-Picture (PiP) na barra para destacar vídeos com 1 clique."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "5 temas escuros em tempo real (Obsidian, Midnight, Crimson, Amethyst e OLED)."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Conjunto completo de ícones da barra superior renovado com traço vetorial uniforme."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.2.0",
+        "date":  "2026-12-11",
+        "title":  "Atualizações Automáticas, Changelog Cumulativo \u0026 Nova UI de Configurações",
+        "changes":  [
+                        {
+                            "kind":  "added",
+                            "text":  "Busca automática de atualizações ao abrir o GhostView + botão manual Verificar atualizações."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Changelog cumulativo integrado que mostra todas as mudanças acumuladas mesmo pulando várias versões."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Nova tela de Configurações redesenhada com menu lateral (Geral, Privacidade, Atualizações \u0026 Changelog)."
+                        }
+                    ]
+    },
+    {
+        "version":  "0.1.0",
+        "date":  "2026-12-10",
+        "title":  "Lançamento Inicial do GhostView Browser",
+        "changes":  [
+                        {
+                            "kind":  "added",
+                            "text":  "Multiabas reais em sessão 100% efêmera (zero persistência em disco) com hibernação automática de abas."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Motor adblock-rust (Brave) em nível de rede com EasyList + EasyPrivacy em RAM, anti-pop-up e anti-overlay."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Botão de Pânico (Ctrl+Shift+X / ESC duplo) com mute imediato e modo Ocultar ou Sair."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Print nativo da viewport (com modo zero-disco) e gravação de aba (.webm) sem diálogo de telas."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Sniffer .m3u8/.mp4/.webm, mini-player com proxy anti-403/CORS e downloader nativo em Rust."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Página inicial dark própria (gvhome://), ícones em névoa ondulada e instalador Windows NSIS personalizado."
+                        }
+                    ]
     }
 ]
