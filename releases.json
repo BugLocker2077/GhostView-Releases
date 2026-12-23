@@ -1,5 +1,27 @@
 [
     {
+        "version":  "1.0.10",
+        "date":  "2026-12-23",
+        "title":  "Adblock Turbinado: Filtro Cosmético Automático, Listas uBlock/PT-BR \u0026 Element Zapper",
+        "changes":  [
+                        {
+                            "kind":  "added",
+                            "text":  "Filtro cosmético automático do adblock-rust em toda página carregada (oculta banners próprios do site, cards Patrocinado e espaços vazios de anúncios)."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Listas uBlock Origin (Filters, Quick Fixes, Privacy) + EasyList Portuguese carregadas em RAM junto ao EasyList (zero disco)."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Element Zapper no menu de botão direito (\u0027GhostView: Ocultar anúncio\u0027) com destaque ao passar o mouse, 1 clique para sumir, Desfazer e ESC para sair."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.10/GhostView_1.0.10_x64-setup.exe",
+        "assetName":  "GhostView_1.0.10_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.10/SHA256SUMS.txt"
+    },
+    {
         "version":  "1.0.9",
         "date":  "2026-12-23",
         "title":  "Descriptografia Nativa de Streams HLS AES-128 em Rust (Zero yt-dlp)",
@@ -8,10 +30,7 @@
                             "kind":  "added",
                             "text":  "Downloader nativo em Rust agora descriptografa streams HLS criptografados (AES-128-CBC + PKCS#7, IV explícito ou sequência) tanto em VOD quanto em lives, sem precisar instalar yt-dlp no PATH."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.9/GhostView_1.0.9_x64-setup.exe",
-        "assetName":  "GhostView_1.0.9_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.9/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "1.0.8",
