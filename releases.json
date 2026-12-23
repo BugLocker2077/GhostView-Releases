@@ -1,5 +1,19 @@
 [
     {
+        "version":  "1.0.9",
+        "date":  "2026-12-23",
+        "title":  "Descriptografia Nativa de Streams HLS AES-128 em Rust (Zero yt-dlp)",
+        "changes":  [
+                        {
+                            "kind":  "added",
+                            "text":  "Downloader nativo em Rust agora descriptografa streams HLS criptografados (AES-128-CBC + PKCS#7, IV explícito ou sequência) tanto em VOD quanto em lives, sem precisar instalar yt-dlp no PATH."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.9/GhostView_1.0.9_x64-setup.exe",
+        "assetName":  "GhostView_1.0.9_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.9/SHA256SUMS.txt"
+    },
+    {
         "version":  "1.0.8",
         "date":  "2026-12-21",
         "title":  "Prompt Inicial do Cofre ao Abrir o Navegador",
@@ -8,10 +22,7 @@
                             "kind":  "added",
                             "text":  "Ao abrir o GhostView com um Cofre existente, exibe automaticamente um card flutuante para destravar o Cofre (restaurando favoritos, logins e configurações) ou continuar sem abrir."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.8/GhostView_1.0.8_x64-setup.exe",
-        "assetName":  "GhostView_1.0.8_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.8/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "1.0.7",
