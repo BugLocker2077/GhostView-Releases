@@ -1,5 +1,23 @@
 [
     {
+        "version":  "1.0.12",
+        "date":  "2026-12-24",
+        "title":  "Downloads \u0026 Prévias Isolados por Aba + Botão Baixar na Prévia",
+        "changes":  [
+                        {
+                            "kind":  "improved",
+                            "text":  "O painel de Downloads \u0026 Streams agora mostra apenas os streams e downloads da aba ativa e encerra a prévia automaticamente ao trocar de aba."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Novo botão \u0027Baixar\u0027 direto no cabeçalho do player de Prévia para baixar ou gravar a stream em exibição em 1 clique."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.12/GhostView_1.0.12_x64-setup.exe",
+        "assetName":  "GhostView_1.0.12_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.12/SHA256SUMS.txt"
+    },
+    {
         "version":  "1.0.11",
         "date":  "2026-12-24",
         "title":  "Detecção Automática de FFmpeg (WinGet \u0026 Pastas Padrão)",
@@ -8,10 +26,7 @@
                             "kind":  "fixed",
                             "text":  "Detecta automaticamente o FFmpeg instalado via WinGet (Links/Packages) e pastas padrão do Windows mesmo fora do PATH, ativando a conversão automática HLS → MP4."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.11/GhostView_1.0.11_x64-setup.exe",
-        "assetName":  "GhostView_1.0.11_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.11/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "1.0.10",
