@@ -1,5 +1,19 @@
 [
     {
+        "version":  "1.0.11",
+        "date":  "2026-12-24",
+        "title":  "Detecção Automática de FFmpeg (WinGet \u0026 Pastas Padrão)",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Detecta automaticamente o FFmpeg instalado via WinGet (Links/Packages) e pastas padrão do Windows mesmo fora do PATH, ativando a conversão automática HLS → MP4."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.11/GhostView_1.0.11_x64-setup.exe",
+        "assetName":  "GhostView_1.0.11_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.11/SHA256SUMS.txt"
+    },
+    {
         "version":  "1.0.10",
         "date":  "2026-12-23",
         "title":  "Adblock Turbinado: Filtro Cosmético Automático, Listas uBlock/PT-BR \u0026 Element Zapper",
@@ -16,10 +30,7 @@
                             "kind":  "added",
                             "text":  "Element Zapper no menu de botão direito (\u0027GhostView: Ocultar anúncio\u0027) com destaque ao passar o mouse, 1 clique para sumir, Desfazer e ESC para sair."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.10/GhostView_1.0.10_x64-setup.exe",
-        "assetName":  "GhostView_1.0.10_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.10/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "1.0.9",
