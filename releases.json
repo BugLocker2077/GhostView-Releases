@@ -1,5 +1,23 @@
 [
     {
+        "version":  "1.0.14",
+        "date":  "2026-12-26",
+        "title":  "Aba de Imagens em Downloads (Grade, Prévia \u0026 Download)",
+        "changes":  [
+                        {
+                            "kind":  "added",
+                            "text":  "Nova aba Imagens no painel de Downloads com grade de miniaturas, filtro \u0027400px+\u0027, botão \u0027↻ Escanear\u0027 e detecção automática (rede + DOM \u003e= 150×150px) isolada pela aba atual."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Prévia ampliada de imagens no mesmo visualizador com proxy anti-403 e botão \u0027Baixar\u0027 em 1 clique (JPG, PNG, WEBP, GIF, AVIF)."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.14/GhostView_1.0.14_x64-setup.exe",
+        "assetName":  "GhostView_1.0.14_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.14/SHA256SUMS.txt"
+    },
+    {
         "version":  "1.0.13",
         "date":  "2026-12-24",
         "title":  "Modo OCULTAR Reversível (Disfarce Rápido / Boss Key)",
@@ -12,10 +30,7 @@
                             "kind":  "improved",
                             "text":  "Botão PÂNICO (Ctrl+Shift+X ou ESC duplo) permanece 100% destrutivo e pode ser acionado mesmo enquanto a janela já está oculta."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.13/GhostView_1.0.13_x64-setup.exe",
-        "assetName":  "GhostView_1.0.13_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.13/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "1.0.12",
