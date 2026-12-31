@@ -1,5 +1,19 @@
 [
     {
+        "version":  "1.0.19",
+        "date":  "2026-12-31",
+        "title":  "Filtro de MP4s Falsos (Testes de Autoplay / Init)",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "O sniffer de vídeos agora ignora automaticamente micro-arquivos MP4 vazios de teste (como canAutoplayInline.mp4, init.mp4, blank.mp4), deixando só vídeos e lives reais."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.19/GhostView_1.0.19_x64-setup.exe",
+        "assetName":  "GhostView_1.0.19_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.19/SHA256SUMS.txt"
+    },
+    {
         "version":  "1.0.18",
         "date":  "2026-12-31",
         "title":  "Correção da Barra de Endereços (Seleção no 1º Clique \u0026 Colagem de URLs)",
@@ -12,10 +26,7 @@
                             "kind":  "improved",
                             "text":  "Proteção anti-concatenação no Ctrl+V e no botão direito \u0027Colar\u0027 ao colar um link completo sobre outro endereço."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.18/GhostView_1.0.18_x64-setup.exe",
-        "assetName":  "GhostView_1.0.18_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.18/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "1.0.17",
