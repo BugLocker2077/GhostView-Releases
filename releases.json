@@ -1,5 +1,23 @@
 [
     {
+        "version":  "1.0.18",
+        "date":  "2026-12-31",
+        "title":  "Correção da Barra de Endereços (Seleção no 1º Clique \u0026 Colagem de URLs)",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Corrigido bug onde clicar na barra de endereços perdia a seleção no mouseup e colava a nova URL grudada no final da antiga (URLs duplicadas)."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Proteção anti-concatenação no Ctrl+V e no botão direito \u0027Colar\u0027 ao colar um link completo sobre outro endereço."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.18/GhostView_1.0.18_x64-setup.exe",
+        "assetName":  "GhostView_1.0.18_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.18/SHA256SUMS.txt"
+    },
+    {
         "version":  "1.0.17",
         "date":  "2026-12-31",
         "title":  "Favoritos \u0026 Histórico sem Fechar Configurações + Nova Aba em 2º Plano",
@@ -12,10 +30,7 @@
                             "kind":  "added",
                             "text":  "Novo botão \u0027+ Aba\u0027 nos favoritos, suporte a Ctrl+Clique, botão do meio e menu de botão direito para abrir vários favoritos em novas abas (2º plano) sem sair do Cofre."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.17/GhostView_1.0.17_x64-setup.exe",
-        "assetName":  "GhostView_1.0.17_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.17/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "1.0.16",
