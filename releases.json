@@ -1,5 +1,23 @@
 [
     {
+        "version":  "1.0.17",
+        "date":  "2026-12-31",
+        "title":  "Favoritos \u0026 Histórico sem Fechar Configurações + Nova Aba em 2º Plano",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Clicar em um favorito no Cofre (ou item do Histórico) não fecha mais a aba de Configurações — ela permanece aberta na barra de abas."
+                        },
+                        {
+                            "kind":  "added",
+                            "text":  "Novo botão \u0027+ Aba\u0027 nos favoritos, suporte a Ctrl+Clique, botão do meio e menu de botão direito para abrir vários favoritos em novas abas (2º plano) sem sair do Cofre."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.17/GhostView_1.0.17_x64-setup.exe",
+        "assetName":  "GhostView_1.0.17_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.17/SHA256SUMS.txt"
+    },
+    {
         "version":  "1.0.16",
         "date":  "2026-12-31",
         "title":  "Correção de Lives LL-HLS (chunklists duplicadas \u0026 Prévia ao vivo)",
@@ -12,10 +30,7 @@
                             "kind":  "fixed",
                             "text":  "Corrigida a Prévia de lives LL-HLS (degradação limpa para HLS estável no proxy, suporte a redirect de edge e remoção de Range indevido em segmentos .m4s/.ts)."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.16/GhostView_1.0.16_x64-setup.exe",
-        "assetName":  "GhostView_1.0.16_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.16/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "1.0.15",
