@@ -1,5 +1,23 @@
 [
     {
+        "version":  "1.0.16",
+        "date":  "2026-12-31",
+        "title":  "Correção de Lives LL-HLS (chunklists duplicadas \u0026 Prévia ao vivo)",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Eliminadas dezenas de chunklist_* duplicadas em lives LL-HLS (remove _HLS_msn/_HLS_part/_HLS_skip, ignora chunklist de áudio isolado e prioriza a playlist master)."
+                        },
+                        {
+                            "kind":  "fixed",
+                            "text":  "Corrigida a Prévia de lives LL-HLS (degradação limpa para HLS estável no proxy, suporte a redirect de edge e remoção de Range indevido em segmentos .m4s/.ts)."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.16/GhostView_1.0.16_x64-setup.exe",
+        "assetName":  "GhostView_1.0.16_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.16/SHA256SUMS.txt"
+    },
+    {
         "version":  "1.0.15",
         "date":  "2026-12-31",
         "title":  "Lives \u0026 Downloads Ativos Visíveis em Qualquer Aba + Correção da Aba Imagens",
@@ -12,10 +30,7 @@
                             "kind":  "fixed",
                             "text":  "Corrigida a renderização da grade da aba Imagens para exibir imediatamente todas as imagens detectadas mesmo antes de iniciar qualquer download."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.15/GhostView_1.0.15_x64-setup.exe",
-        "assetName":  "GhostView_1.0.15_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.15/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "1.0.14",
