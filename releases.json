@@ -1,5 +1,23 @@
 [
     {
+        "version":  "1.0.20",
+        "date":  "2026-12-31",
+        "title":  "Correção de HTTP 403 no Download de Lives HLS (Headers Reais + Fallback)",
+        "changes":  [
+                        {
+                            "kind":  "fixed",
+                            "text":  "Captura os headers reais da aba em RAM (Cookie, Referer, Origin, Authorization, User-Agent) ao detectar streams de vídeo e aplica fallback automático anti-403 em 3 etapas no downloader HLS."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Acompanha redirects de servidores edge ao resolver playlists master e variantes HLS."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.20/GhostView_1.0.20_x64-setup.exe",
+        "assetName":  "GhostView_1.0.20_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.20/SHA256SUMS.txt"
+    },
+    {
         "version":  "1.0.19",
         "date":  "2026-12-31",
         "title":  "Filtro de MP4s Falsos (Testes de Autoplay / Init)",
@@ -8,10 +26,7 @@
                             "kind":  "fixed",
                             "text":  "O sniffer de vídeos agora ignora automaticamente micro-arquivos MP4 vazios de teste (como canAutoplayInline.mp4, init.mp4, blank.mp4), deixando só vídeos e lives reais."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.19/GhostView_1.0.19_x64-setup.exe",
-        "assetName":  "GhostView_1.0.19_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.19/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "1.0.18",
