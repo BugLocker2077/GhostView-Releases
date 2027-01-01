@@ -1,5 +1,23 @@
 [
     {
+        "version":  "1.0.21",
+        "date":  "2026-12-31",
+        "title":  "Tamanho em Tempo Real nos Downloads \u0026 Lives",
+        "changes":  [
+                        {
+                            "kind":  "added",
+                            "text":  "Mostra o tamanho baixado em tempo real (KB/MB/GB) durante gravações de lives, downloads diretos (baixado / total) e ao concluir o arquivo."
+                        },
+                        {
+                            "kind":  "improved",
+                            "text":  "Estendido o fallback automático anti-403 com headers reais da aba também para downloads diretos de vídeos (.mp4/.webm) e imagens."
+                        }
+                    ],
+        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.21/GhostView_1.0.21_x64-setup.exe",
+        "assetName":  "GhostView_1.0.21_x64-setup.exe",
+        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.21/SHA256SUMS.txt"
+    },
+    {
         "version":  "1.0.20",
         "date":  "2026-12-31",
         "title":  "Correção de HTTP 403 no Download de Lives HLS (Headers Reais + Fallback)",
@@ -12,10 +30,7 @@
                             "kind":  "improved",
                             "text":  "Acompanha redirects de servidores edge ao resolver playlists master e variantes HLS."
                         }
-                    ],
-        "downloadUrl":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.20/GhostView_1.0.20_x64-setup.exe",
-        "assetName":  "GhostView_1.0.20_x64-setup.exe",
-        "sha256Url":  "https://github.com/BugLocker2077/GhostView-Releases/releases/download/v1.0.20/SHA256SUMS.txt"
+                    ]
     },
     {
         "version":  "1.0.19",
